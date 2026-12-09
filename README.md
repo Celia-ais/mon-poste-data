@@ -27,7 +27,7 @@ Dépôt de validation de mon environnement de travail, réalisé par **Prénom N
 
 ## Structure du dépôt
 
-- `donnees/` : fichier de ventes de Café Data (janvier 2026)
+- `donnees/` : fichier de ventes de Café Data (janvier 2026)git add
 - `scripts/` : `hello.py` et `ventes.py`
 - `notebooks/` : analyse exploratoire avec graphique
 - `sql/` : requêtes MySQL
@@ -55,9 +55,11 @@ Le même résultat est obtenu en Python, dans le notebook, en SQL et dans Power 
 ## Captures
 
 ### Terminal CMD
-![CMD](captures/01_cmd.png)
+![CMD](captures/cmd1.png)
+![CMD](captures/cmd2.png)
+![CMD](captures/cmd3.png)
 
-### Git Bash
+### Git Bash ( à faire)
 ![Git Bash](captures/02_gitbash.png)
 
 ### Dépôt GitHub

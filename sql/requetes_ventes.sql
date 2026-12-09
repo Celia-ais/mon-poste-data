@@ -30,3 +30,7 @@ FROM ventes_cafe
 WHERE site = 'Gare'
 GROUP BY produit
 ORDER BY ca DESC;
+
+USE cafe;
+SELECT produit, SUM(quantite * prix_unitaire) AS ca FROM ventes_cafe GROUP BY produit ORDER BY ca DESC;
+exit
