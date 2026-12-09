@@ -21,8 +21,8 @@ Dépôt de validation de mon environnement de travail, réalisé par **Prénom N
  | OK |
 | pandas | pandas==3.1.2 | OK |
 | Notebook (Jupyter VS Code ou Colab) | jupyter_core==5.9.1 | OK |
-| MySQL Server | ... | OK |
-| MySQL Workbench | MySQL Community Server - GPL (8.4.13) | OK |
+| MySQL Server | MySQL Community Server - GPL (8.4.13) | OK |
+| MySQL Workbench | MySQL Workbench 26.10.0.1. | OK |
 | Power BI Desktop | Version : 2.160.1233.0 64-bit (novembre 2026) | OK |
 
 ## Structure du dépôt
