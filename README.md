@@ -59,7 +59,7 @@ Le même résultat est obtenu en Python, dans le notebook, en SQL et dans Power 
 ![CMD](captures/cmd2.png)
 ![CMD](captures/cmd3.png)
 
-### Git Bash ( à faire)
+### Git Bash 
 ![Git Bash](captures/02_gitbash.png)
 
 ### Dépôt GitHub
